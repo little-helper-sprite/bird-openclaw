@@ -6,6 +6,8 @@ Fast, reliable Twitter/X access via the [bird CLI](https://github.com/ysugimoto/
 
 This OpenClaw skill provides authenticated Twitter/X interaction when web_fetch or browser tools fail on X/Twitter URLs. It handles reading tweets, timelines, searching, and more via the bird CLI.
 
+**Cross-platform:** Uses `npx bird` (Node.js) instead of native binaries, so it works on Intel Macs, M-series Macs, ARM, and other architectures without compilation.
+
 **Account:** Configured for @FRCP_11 (J. Schmidt)
 
 ## Features
@@ -27,10 +29,12 @@ This OpenClaw skill provides authenticated Twitter/X interaction when web_fetch 
    # Or manually copy to ~/.openclaw/skills/bird/
    ```
 
-2. Install bird CLI:
+2. Install bird CLI (or skip — npx installs on demand):
    ```bash
    npm install -g bird
    ```
+   
+   **Note:** The skill uses `npx bird`, which auto-installs if needed. Global install is optional but faster for repeated use.
 
 3. Configure credentials at `~/.openclaw/credentials/twitter-cookies.json`:
    ```json
