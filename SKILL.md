@@ -7,6 +7,8 @@ description: Read and interact with Twitter/X using bird CLI via npx (cross-plat
 
 Fast, reliable Twitter/X access via the bird CLI with stored credentials.
 
+**Upstream:** [bird-twitter](https://www.npmjs.com/package/bird-twitter) on npm
+
 ## When to Use
 
 Use bird instead of web_fetch or browser when:
