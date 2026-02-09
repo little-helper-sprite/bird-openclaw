@@ -2,6 +2,16 @@
 
 Complete reference for bird CLI commands via `bird_helper.sh`.
 
+## Platform Support
+
+Works on **Intel Macs**, **Apple Silicon Macs** (M1/M2/M3), and **Linux** (x86_64/ARM64).
+
+Installation via npm works cross-platform:
+```bash
+npm install -g bird-twitter  # Intel/M-series Macs ✅
+npx bird-twitter             # One-shot (any platform)
+```
+
 ## Reading & Viewing
 
 ### Read a specific tweet

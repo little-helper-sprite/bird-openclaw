@@ -1,6 +1,6 @@
 ---
 name: bird
-description: Read and interact with Twitter/X using the bird CLI. Use when web_fetch or browser tools fail on X/Twitter URLs, when reading specific tweets by ID or URL, when fetching timeline/feed, searching tweets, or any Twitter/X interaction requiring authenticated access. Account @FRCP_11 (J. Schmidt).
+description: Read and interact with Twitter/X using bird CLI via npx (cross-platform: Intel/M-series/ARM). Use when web_fetch or browser tools fail on X/Twitter URLs, when reading specific tweets by ID or URL, when fetching timeline/feed, searching tweets, or any Twitter/X interaction requiring authenticated access. Account @FRCP_11 (J. Schmidt).
 ---
 
 # Bird CLI for Twitter/X
@@ -18,10 +18,19 @@ Use bird instead of web_fetch or browser when:
 
 ## Quick Start
 
+**Platform Support:** Works on Intel Macs, Apple Silicon (M1/M2/M3), and Linux (x86_64/ARM64) via npx.
+
 All commands use the helper script with auto-loaded credentials:
 
 ```bash
 ./scripts/bird_helper.sh <command> [options]
+```
+
+If installing globally:
+```bash
+npm install -g bird-twitter  # Works on Intel/M-series Macs
+# or use npx for one-shot commands
+npx bird-twitter read <tweet-id> --json
 ```
 
 ### Read a specific tweet
