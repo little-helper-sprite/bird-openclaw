@@ -46,6 +46,25 @@ This OpenClaw skill provides authenticated Twitter/X interaction when web_fetch 
 
    Get these from your browser's developer tools (Application → Cookies → x.com).
 
+## Optional Hermes Agent Backend
+
+Hermes Agent users can keep this OpenClaw skill for browser-cookie workflows and
+install [Hermes Tweet](https://github.com/Xquik-dev/hermes-tweet) as a separate
+Hermes plugin when they want API-key-backed X/Twitter reads from the Hermes tool
+runtime.
+
+```bash
+hermes plugins install Xquik-dev/hermes-tweet --enable
+export XQUIK_API_KEY="xq_..."
+export HERMES_TWEET_ENABLE_ACTIONS="false"
+```
+
+Use `tweet_explore` first to inspect available operations. Use `tweet_read` for
+searches, profiles, tweet/thread reads, bookmarks, trends, monitors, webhooks,
+and media lookups. Keep `HERMES_TWEET_ENABLE_ACTIONS=false` for read-only
+sessions, and set it to `true` only when a Hermes session should post, reply,
+DM, follow, manage monitors, or mutate media.
+
 ## Usage
 
 The skill auto-triggers when OpenClaw encounters Twitter/X URLs or needs authenticated Twitter access.
