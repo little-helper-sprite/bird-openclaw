@@ -8,8 +8,8 @@ Works on **Intel Macs**, **Apple Silicon Macs** (M1/M2/M3), and **Linux** (x86_6
 
 Installation via npm works cross-platform:
 ```bash
-npm install -g bird-twitter  # Intel/M-series Macs ✅
-npx bird-twitter             # One-shot (any platform)
+npm install -g @steipete/bird  # Intel/M-series Macs
+npx @steipete/bird             # One-shot (any platform)
 ```
 
 ## Reading & Viewing
@@ -119,7 +119,7 @@ Shorthand (auto-detects read):
 ./scripts/bird_helper.sh whoami
 ```
 
-Shows logged-in account (@FRCP_11)
+Shows the logged-in account for the configured cookies.
 
 ### User profile info
 ```bash
@@ -138,7 +138,21 @@ Shows logged-in account (@FRCP_11)
 ./scripts/bird_helper.sh reply <tweet-id-or-url> "<text>"
 ```
 
-**Note:** Posting and replying should be done with explicit user approval.
+**Note:** Posting and replying should be done only after explicit user approval.
+Show the logged-in account, target tweet, exact text or media, and cleanup step
+before running either command.
+
+## Optional TweetClaw Companion
+
+Use this Bird skill for local CLI reads and simple account actions. If the
+workflow needs OpenClaw plugin inspection, follower export, media upload or
+download, direct messages, monitor setup, webhooks, or giveaway draws, install
+TweetClaw separately:
+
+```bash
+openclaw plugins install npm:@xquik/tweetclaw
+openclaw plugins inspect tweetclaw --runtime --json
+```
 
 ## Common Options
 

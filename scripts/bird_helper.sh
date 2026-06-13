@@ -12,4 +12,4 @@ fi
 export AUTH_TOKEN=$(node -e "console.log(require('$CREDS_FILE').auth_token)")
 export CT0=$(node -e "console.log(require('$CREDS_FILE').ct0)")
 
-npx bird "$@"
+npx -y @steipete/bird "$@"
